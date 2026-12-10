@@ -7,3 +7,4 @@ One line per post, newest last: date | slot | pillar | format | topic | permalin
 2026-12-07 | evening | 4 Tech in Real Life (healthcare) | carousel 6 | NEJM AI study: AI care plans cost 3x doctors' plans | https://www.instagram.com/p/Dgq1SfDG7Zk/
 2026-12-08 | evening | 2 World of Data | carousel 7 | 5 data terms everyone uses wrong | https://www.instagram.com/p/DgtfYdmlz9S/
 2026-12-09 | lunch | 2 World of Data | reel 43s (focus music) | Reel version of 5 data terms everyone uses wrong | https://www.instagram.com/reel/DgvKFD6hb22/
+2026-12-09 | evening | 5 My Learning Journey | reel 38s (warm music) | What I'd tell you starting in data: 4 lessons + BLS/WEF job outlook | https://www.instagram.com/reel/Dgv5QhNTYiB/
