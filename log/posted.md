@@ -9,3 +9,4 @@ One line per post, newest last: date | slot | pillar | format | topic | permalin
 2026-12-09 | lunch | 2 World of Data | reel 43s (focus music) | Reel version of 5 data terms everyone uses wrong | https://www.instagram.com/reel/DgvKFD6hb22/
 2026-12-09 | evening | 5 My Learning Journey | reel 38s (warm music) | What I'd tell you starting in data: 4 lessons + BLS/WEF job outlook | https://www.instagram.com/reel/Dgv5QhNTYiB/
 2026-12-10 | morning | 1 AI Made Simple | reel 44s (cinematic music) | AI found a possible dwarf planet in 5 hours (Claude + NASA TESS data, TESS TNO-2) + validation lesson | https://www.instagram.com/reel/DgxTI8mTxQw/
+2026-12-10 | lunch | 3 AI Tools and Experiments | reel 38s (focus music) | Check any AI answer in 60 seconds: 4-step checklist + EBU/BBC study (45% of AI news answers had significant issues) | https://www.instagram.com/reel/Dgxt0yzqTPg/
