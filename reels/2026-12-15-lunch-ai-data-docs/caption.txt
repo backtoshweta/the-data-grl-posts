@@ -1,0 +1,17 @@
+Undocumented tables? Let AI write the first draft. ✍️
+
+Give AI the shape of the table (the column list and the SQL that builds it), never real rows or patient data. Ask for one plain line per column, then ask which columns it's guessing about. Those guesses become questions for the table owner.
+
+Why it matters: in dbt Labs' 2026 State of Analytics Engineering report, 83% of data teams ranked trust in data as a priority (up from 66%), and 41% said unclear data ownership gets in their way.
+
+My take from healthcare data: a confident guess is worse than a blank. Drafted by AI, approved by a human, with a name on it.
+
+Which table would you document first?
+A) The one everyone queries
+B) The one nobody understands
+C) The one you built last
+Comment A, B or C 👇 Save this for your next new table, share it with your data team, and follow for more.
+
+Source: dbt Labs, 2026 State of Analytics Engineering report (363 respondents)
+
+#artificialintelligence #datascience #machinelearning #dataengineering #datadocumentation
