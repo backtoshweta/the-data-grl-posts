@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:IDB;src:url(fonts/InterDisplay-Bold.otf)}
+@font-face{font-family:IDK;src:url(fonts/InterDisplay-Black.otf)}
+@font-face{font-family:IDM;src:url(fonts/InterDisplay-Medium.otf)}
+@font-face{font-family:IDS;src:url(fonts/InterDisplay-SemiBold.otf)}
+@font-face{font-family:Lora;src:url(fonts/Lora-Italic-Variable.ttf);font-style:italic}
+@font-face{font-family:Anton;src:url(fonts/Anton-Regular.ttf)}
+@font-face{font-family:Mono;src:url(fonts/AnonymousPro-Bold.ttf)}
+html,body{margin:0;width:540px;height:960px;overflow:hidden;background:#000}
+#c{position:absolute;left:0;top:0;width:540px;height:960px}
+#ov{position:absolute;left:0;top:0;width:540px;height:960px;pointer-events:none}
+.it{position:absolute;will-change:transform,opacity}
+.w{display:inline-block;white-space:pre}
+.hand{position:absolute;left:28px;bottom:150px;font:13px IDB;letter-spacing:.4px}
+.bar{position:absolute;left:0;top:0;height:5px}
+.tag{position:absolute;left:28px;top:118px;font:11px IDB;letter-spacing:1.6px;padding:6px 12px;border-radius:20px}
+.lbl{position:absolute;transform:translate(-50%,-50%);font:11px IDB;white-space:nowrap}
+</style></head><body><canvas id="c"></canvas><div id="ov"></div>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as core from './core.js';
+const name=new URLSearchParams(location.search).get('reel');
+const mod=await import('./reels/'+name+'.js');
+await document.fonts.load('40px IDB');await document.fonts.load('40px Anton');await document.fonts.load('italic 40px Lora');await document.fonts.load('40px Mono');await document.fonts.load('40px IDK');await document.fonts.load('40px IDM');
+const R=mod.default(core);
+window.meta={duration:R.duration,cues:core.cues};
+window.renderAt=(t)=>{R.update(t);core.ov.update(t);R.render(t);return 1};
+window.ready=1;
+</script></body></html>
